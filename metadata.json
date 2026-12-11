@@ -1,0 +1,8 @@
+{
+  "name": "Midnight Dossier",
+  "description": "A 3D noir social deduction game of Mafia, secret roles, and midnight deception.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
